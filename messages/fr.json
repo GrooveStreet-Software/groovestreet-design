@@ -2,7 +2,7 @@
   "metadata": {
     "title": "GROOVESTREET — Digitalisons Votre Entreprise",
     "siteName": "GROOVESTREET",
-    "description": "Conception et développement premium à des tarifs adaptés aux entreprises en croissance. Devis fixes en UGX, dates de lancement par écrit. Basé à Kampala, au service de l'Afrique de l'Est et du monde.",
+    "description": "Conception et développement premium à des tarifs adaptés aux entreprises en croissance. Devis fixes en UGX, dates de lancement par écrit. Basé en Ouganda, au service de l'Afrique de l'Est et du monde.",
     "ogImageAlt": "Aperçu du site GROOVESTREET"
   },
   "cookieConsent": {
@@ -41,7 +41,7 @@
     "closeMenu": "Fermer le menu"
   },
   "hero": {
-    "badge": "Conception Web · Kampala · Au service de l'Afrique et au-delà",
+    "badge": "Conception Web · Au service de l'Afrique et au-delà",
     "headline": {
       "line1": "GROOVE",
       "line2": "STREET",
@@ -125,7 +125,7 @@
       "sarah": {
         "quote": "Ils ont construit le site de mon restaurant en deux semaines. Je reçois des appels de réservation tous les jours.",
         "author": "Sarah Nakato",
-        "role": "Propriétaire, Restaurant de Kampala",
+        "role": "Propriétaire, Restaurant",
         "rating": "5"
       },
       "michael": {
@@ -271,7 +271,8 @@
       "country": "Monde",
       "social": "Réseaux Sociaux",
       "whatsapp": "WhatsApp",
-      "github": "GitHub"
+      "github": "GitHub",
+      "phoneAlt": "Téléphone"
     },
     "modal": {
       "close": "Fermer le formulaire de contact",
@@ -312,7 +313,7 @@
     "newTabHint": "S'ouvre dans un nouvel onglet",
     "metadata": {
       "title": "Exemples de sites web — GROOVESTREET",
-      "description": "Découvrez des exemples de sites web réalisés par GROOVESTREET : hôtels, restaurants, santé, immobilier et SaaS, conçus à Kampala pour des clients du monde entier."
+      "description": "Découvrez des exemples de sites web réalisés par GROOVESTREET : hôtels, restaurants, santé, immobilier et SaaS, conçus en Ouganda pour des clients du monde entier."
     },
     "items": {
       "hotel": {
@@ -428,18 +429,18 @@
     },
     "about": {
       "title": "À propos — GROOVESTREET",
-      "description": "Découvrez GROOVESTREET : un studio de design à Kampala où une équipe concentrée crée avec l'IA.",
+      "description": "Découvrez GROOVESTREET : un studio de design en Ouganda où une équipe concentrée crée avec l'IA.",
       "label": "À propos",
       "heading": "Le Studio",
       "subtitle": "Une équipe, amplifiée par l'IA",
       "whoTitle": "Qui nous sommes",
-      "whoBody": "GROOVESTREET est une agence de conception logicielle basée à Kampala, en Ouganda. Nous concevons et construisons des sites web, des logiciels et des outils numériques premium pour les entreprises en croissance en Afrique de l'Est et au-delà.",
+      "whoBody": "GROOVESTREET est une agence de conception logicielle basée en Ouganda. Nous concevons et construisons des sites web, des logiciels et des outils numériques premium pour les entreprises en croissance en Afrique de l'Est et au-delà.",
       "whoBody2": "Nous sommes une équipe concentrée qui utilise l'IA comme un outil, pas comme un remplacement du savoir-faire. Cette combinaison nous permet d'avancer plus vite, de maîtriser les coûts et d'offrir une finition qu'une structure d'agence classique aurait du mal à égaler.",
       "whatTitle": "Ce que nous faisons",
       "howTitle": "Notre méthode",
       "howBody": "Notre processus est simple : Découverte, Devis, Conception, Réalisation, Lancement. Vous nous parlez de votre activité, nous établissons un devis fixe en UGX avec un calendrier écrit, puis nous concevons, réalisons et testons sur de vrais appareils.",
       "teamTitle": "L'Équipe",
-      "teamSubtitle": "Quatre personnes, un studio",
+      "teamSubtitle": "Cinq personnes, un studio",
       "motivationLabel": "Pourquoi nous le faisons",
       "linksLabel": "Nous trouver",
       "contactTitle": "Contact",
@@ -484,10 +485,21 @@
         "elvis": {
           "name": "Eilu Elvis",
           "role": "Directeur des opérations (COO)",
-          "image": "/team/elvis.svg",
+          "image": "/team/Elvis.jpeg",
           "description": "Elvis fait tourner le studio : opérations, calendriers de livraison et détails quotidiens qui permettent à l'équipe de se concentrer sur les clients.",
           "motivation": "Il croit que de bonnes opérations sont invisibles — le bon devis, le bon calendrier et aucune surprise entre le lancement et la livraison.",
           "links": {}
+        },
+        "akandinda": {
+          "name": "Akandinda Junior",
+          "role": "Designer",
+          "image": "/team/akandinda-junior.jpg",
+          "description": "Akandinda façonne le côté visuel de GROOVESTREET : direction artistique, design d'interface et les détails qui rendent chaque page soignée.",
+          "motivation": "Il croit qu'une petite entreprise mérite un design qui inspire confiance, pas quelque chose d'improvisé.",
+          "links": {
+            "portfolio": "Portfolio"
+          },
+          "portfolioUrl": "https://akandindajunior.vercel.app/"
         }
       }
     }

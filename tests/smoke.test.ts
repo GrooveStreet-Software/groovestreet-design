@@ -43,7 +43,7 @@ describe("GROOVESTREET Site", () => {
     it("renders the Live Sample section", async () => {
       const { html } = await fetchOk("/en");
       expect(html).toContain("Live Sample");
-      expect(html).toContain("https://hotel-groovestreet-live.netlify.app/");
+      expect(html).toContain("https://hotel-groovestreet.netlify.app/");
       expect(html).toContain("More Samples");
     });
 
@@ -338,12 +338,13 @@ describe("GROOVESTREET Site", () => {
       expect(html).toContain("Privacy Policy");
     });
 
-    it("features four team members", async () => {
+    it("features five team members", async () => {
       const { html } = await fetchOk("/en/about");
       expect(html).toContain("Atigo Paul Odoch");
       expect(html).toContain("Namusoboko Nelson");
       expect(html).toContain("Stuart Muwonge");
       expect(html).toContain("Eilu Elvis");
+      expect(html).toContain("Akandinda Junior");
       expect(html).not.toContain("Okello Josh");
       expect(html).not.toContain("Ashaba Emily");
       expect(html).toContain("Team Lead");
@@ -354,10 +355,12 @@ describe("GROOVESTREET Site", () => {
       expect(html).toContain("/team/atigo.jpg");
       expect(html).toContain("/team/nelson.jpg");
       expect(html).toContain("/team/stuart.svg");
-      expect(html).toContain("/team/elvis.svg");
+      expect(html).toContain("/team/Elvis.jpeg");
+      expect(html).toContain("/team/akandinda-junior.jpg");
       expect(html).toContain("Why we do it");
       expect(html).toContain("https://atigo.dev/");
       expect(html).toContain("https://namusoboko.dev");
+      expect(html).toContain("https://akandindajunior.vercel.app/");
       expect(html).toContain("https://github.com/GrooveStreet-Software");
     });
 

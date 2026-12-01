@@ -4,10 +4,8 @@ import { useEffect } from "react";
 
 export default function Error({
   error,
-  reset,
 }: {
   error: Error & { digest?: string };
-  reset: () => void;
 }) {
   useEffect(() => {
     console.error(error);
@@ -20,7 +18,7 @@ export default function Error({
         An unexpected error occurred. Please try again.
       </p>
       <button
-        onClick={reset}
+        onClick={() => window.location.reload()}
         className="mt-8 rounded-lg bg-white px-6 py-3 font-semibold text-black transition hover:bg-gray-200"
       >
         Try again

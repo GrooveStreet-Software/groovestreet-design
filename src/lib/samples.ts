@@ -19,7 +19,7 @@ export const samplePreviews: SamplePreview[] = [
   {
     key: "brutalist",
     messageKey: "hotel",
-    file: "https://hotel-groovestreet-live.netlify.app/",
+    file: "https://hotel-groovestreet.netlify.app/",
     image: "/samples-shots/hotel.jpg",
   },
   {

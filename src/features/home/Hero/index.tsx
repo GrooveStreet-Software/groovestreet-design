@@ -4,7 +4,6 @@ import { useRef } from "react";
 import { motion, useScroll, useTransform } from "motion/react";
 import { useTranslations } from "next-intl";
 import { Badge } from "@/components/ui";
-import { useHeroMouseEffect } from "./hooks";
 import {
   HeroHeadline,
   HeroButtons,
@@ -16,7 +15,6 @@ import {
 
 export function Hero() {
   const t = useTranslations("hero");
-  const { shapeRef } = useHeroMouseEffect();
   const sectionRef = useRef<HTMLElement>(null);
   const { scrollYProgress } = useScroll({
     target: sectionRef,
@@ -37,10 +35,10 @@ export function Hero() {
 
       <motion.div
         style={{ y: contentY, opacity: contentOpacity }}
-        className="container mx-auto relative z-10"
+        className="container relative z-10 mx-auto"
       >
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-          <div>
+        <div className="grid grid-cols-1 items-center gap-12 md:grid-cols-2 md:gap-8 lg:gap-12">
+          <div className="flex flex-col">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -59,7 +57,7 @@ export function Hero() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.4 }}
-              className="text-neutral-400 mb-8 max-w-md text-lg"
+              className="mb-8 max-w-md text-lg text-neutral-400"
             >
               {t("description")}
             </motion.p>
@@ -67,7 +65,11 @@ export function Hero() {
             <HeroButtons />
           </div>
 
-          <HeroShape ref={shapeRef} />
+          <div className="mx-auto w-full max-w-[320px] sm:max-w-[380px] md:max-w-[460px]">
+            <div className="relative aspect-square w-full">
+              <HeroShape />
+            </div>
+          </div>
         </div>
 
         <HeroStats />

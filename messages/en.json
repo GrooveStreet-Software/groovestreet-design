@@ -2,7 +2,7 @@
   "metadata": {
     "title": "GROOVESTREET — Digitizing Your Business",
     "siteName": "GROOVESTREET",
-    "description": "Premium design and build at rates that fit a growing business. Fixed UGX quotes, launch dates in writing. Based in Kampala, serving East Africa and worldwide.",
+    "description": "Premium design and build at rates that fit a growing business. Fixed UGX quotes, launch dates in writing. Based in Uganda, serving East Africa and worldwide.",
     "ogImageAlt": "GROOVESTREET Website Preview"
   },
   "cookieConsent": {
@@ -41,7 +41,7 @@
     "closeMenu": "Close menu"
   },
   "hero": {
-    "badge": "Website Design · Kampala · Serving Africa and beyond",
+    "badge": "Website Design · Serving Africa and beyond",
     "headline": {
       "line1": "GROOVE",
       "line2": "STREET",
@@ -125,7 +125,7 @@
       "sarah": {
         "quote": "They built my restaurant website in two weeks. I get booking calls every day now. Best money I've spent on my business.",
         "author": "Sarah Nakato",
-        "role": "Owner, Kampala Restaurant",
+        "role": "Owner, Restaurant",
         "rating": "5"
       },
       "michael": {
@@ -271,7 +271,8 @@
       "country": "Worldwide",
       "social": "Social",
       "whatsapp": "WhatsApp",
-      "github": "GitHub"
+      "github": "GitHub",
+      "phoneAlt": "Phone"
     },
     "modal": {
       "close": "Close contact form",
@@ -312,7 +313,7 @@
     "newTabHint": "Opens in a new tab",
     "metadata": {
       "title": "Website Design Samples — GROOVESTREET",
-      "description": "Explore live website samples by GROOVESTREET: hotels, restaurants, healthcare, real estate and SaaS, built in Kampala for clients worldwide."
+      "description": "Explore live website samples by GROOVESTREET: hotels, restaurants, healthcare, real estate and SaaS, built in Uganda for clients worldwide."
     },
     "items": {
       "hotel": {
@@ -428,18 +429,18 @@
     },
     "about": {
       "title": "About Us — GROOVESTREET",
-      "description": "Meet GROOVESTREET: a design studio in Kampala where a focused team builds with AI.",
+      "description": "Meet GROOVESTREET: a design studio in Uganda where a focused team builds with AI.",
       "label": "About Us",
       "heading": "The Studio",
       "subtitle": "A Team, Amplified by AI",
       "whoTitle": "Who We Are",
-      "whoBody": "GROOVESTREET is a software design agency based in Kampala, Uganda. We design and build premium websites, software and digital tools for growing businesses across East Africa and beyond.",
+      "whoBody": "GROOVESTREET is a software design agency based in Uganda. We design and build premium websites, software and digital tools for growing businesses across East Africa and beyond.",
       "whoBody2": "We are a focused team that uses AI as a tool, not a replacement for craft. That combination lets us move faster, keep costs down, and deliver a level of polish a traditional agency structure would struggle to match.",
       "whatTitle": "What We Do",
       "howTitle": "How We Work",
       "howBody": "Our process is simple: Discovery, Quote, Design, Build, Launch. You tell us about your business, we give you a fixed UGX quote with a written timeline, then we design, build and test on real devices before launch.",
       "teamTitle": "The Team",
-      "teamSubtitle": "Four people, one studio",
+      "teamSubtitle": "Five people, one studio",
       "motivationLabel": "Why we do it",
       "linksLabel": "Find us",
       "contactTitle": "Contact",
@@ -484,10 +485,21 @@
         "elvis": {
           "name": "Eilu Elvis",
           "role": "Chief Operating Officer (COO)",
-          "image": "/team/elvis.svg",
+          "image": "/team/Elvis.jpeg",
           "description": "Elvis keeps the studio running: operations, delivery schedules and the day-to-day details that let the team focus on client work.",
           "motivation": "He believes good operations are invisible — the right quote, the right timeline, and no surprises between kickoff and launch.",
           "links": {}
+        },
+        "akandinda": {
+          "name": "Akandinda Junior",
+          "role": "Designer",
+          "image": "/team/akandinda-junior.jpg",
+          "description": "Akandinda shapes the visual side of GROOVESTREET: brand direction, interface design and the details that make every page feel considered.",
+          "motivation": "He believes a small business deserves design that feels established, not improvised.",
+          "links": {
+            "portfolio": "Portfolio"
+          },
+          "portfolioUrl": "https://akandindajunior.vercel.app/"
         }
       }
     }
@@ -521,7 +533,7 @@
     "title": "A website,",
     "subtitle": "running live",
     "description": "This is a site we built, already live on its own domain — running below exactly as your customers would see it.",
-    "url": "https://hotel-groovestreet-live.netlify.app/",
+    "url": "https://hotel-groovestreet.netlify.app/",
     "liveBadge": "Live",
     "newTabHint": "Opens in a new tab",
     "viewAll": "More Samples"

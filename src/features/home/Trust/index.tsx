@@ -11,7 +11,7 @@ import { Marquee, Reveal } from "@/components";
  * we have worked with, and we do not own their brand assets.
  */
 const CLIENTS = [
-  "Kampala Restaurant",
+  "Restaurant",
   "Okello Designs",
   "Achieng Academy",
   "Ssemwanga Motors",

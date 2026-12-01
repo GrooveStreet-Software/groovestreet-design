@@ -1,12 +1,6 @@
 "use client";
 
-export default function GlobalError({
-  
-  reset,
-}: {
-  _error: Error & { digest?: string };
-  reset: () => void;
-}) {
+export default function GlobalError() {
   return (
     <html>
       <body>
@@ -16,7 +10,7 @@ export default function GlobalError({
             A critical error occurred. Please try again.
           </p>
           <button
-            onClick={reset}
+            onClick={() => window.location.reload()}
             className="mt-8 rounded-lg bg-white px-6 py-3 font-semibold text-black transition hover:bg-gray-200"
           >
             Try again

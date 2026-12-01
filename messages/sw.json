@@ -2,7 +2,7 @@
   "metadata": {
     "title": "GROOVESTREET — Kujidhibitisha Uchumi Wako",
     "siteName": "GROOVESTREET",
-    "description": "Kiwango cha kutosha na kufanywa kwa bei ambazo inalingana na jiji la kuzaliana. Ranga tangu Kampala, kunahudisha Afrika Mashariki na duniani.",
+    "description": "Kiwango cha kutosha na kufanywa kwa bei ambazo inalingana na jiji la kuzaliana. Ranga tangu Uganda, kunahudisha Afrika Mashariki na duniani.",
     "ogImageAlt": "Mchoro wa Aina ya GROOVESTREET"
   },
   "cookieConsent": {
@@ -41,7 +41,7 @@
     "closeMenu": "Funga orodha"
   },
   "hero": {
-    "badge": "Kiuntomi cha Mfundi · Kampala · Kunahudisha Afrika Mashariki na panda",
+    "badge": "Kiuntomi cha Mfundi · Kunahudisha Afrika Mashariki na panda",
     "headline": {
       "line1": "GROOVE",
       "line2": "STREET",
@@ -271,7 +271,8 @@
       "country": "Duniani",
       "social": "Shule",
       "whatsapp": "WhatsApp",
-      "github": "GitHub"
+      "github": "GitHub",
+      "phoneAlt": "Simu"
     },
     "modal": {
       "close": "Funga kifungu cha mteja",
@@ -312,7 +313,7 @@
     "newTabHint": "Kuanza kwenye kifungu mpya",
     "metadata": {
       "title": "Mifano ya Tovuti — GROOVESTREET",
-      "description": "Gundua mifano ya tovuti zilizo hai kutoka GROOVESTREET: hoteli, mikahawa, afya, majengo na SaaS, zilizojengwa Kampala kwa wateja duniani."
+      "description": "Gundua mifano ya tovuti zilizo hai kutoka GROOVESTREET: hoteli, mikahawa, afya, majengo na SaaS, zilizojengwa Uganda kwa wateja duniani."
     },
     "items": {
       "hotel": {
@@ -372,28 +373,30 @@
     },
     "about": {
       "title": "Kuhusu — GROOVESTREET",
-      "description": "Kuona GROOVESTREET: chanzo cha biashara cha mteja cha Kampala ambapo kundi mmoja unaofanya kwa kiufuzi.",
+      "description": "Kuona GROOVESTREET: chanzo cha biashara cha mteja wa Uganda ambapo kundi mmoja unaofanya kwa kiufuzi.",
       "label": "Kuhusu",
       "heading": "Kiwanja",
       "subtitle": "Kundi mmoja, nguvu kubwa",
       "whoTitle": "Kwa aina gani tunafanya kazi",
-      "whoBody": "GROOVESTREET ni wakala wa ubunifu wa programu ulioko Kampala, Uganda. Tunabuni na kujenga tovuti, programu na zana za kidijitali za hali ya juu kwa biashara zinazokua Afrika Mashariki na zaidi.",
+      "whoBody": "GROOVESTREET ni wakala wa ubunifu wa programu ulioko Uganda. Tunabuni na kujenga tovuti, programu na zana za kidijitali za hali ya juu kwa biashara zinazokua Afrika Mashariki na zaidi.",
       "whoBody2": "Tunapata kundi mmoja cha kataalamu wa kisasa, ambao inasaidia matumizi ya msingi. Hii inapunguze gharama, kusaidia matumizi ya msingi ya uwazi, na kuongeza ujuzi wa kibinadamu.",
       "whatTitle": "Kile Tunafanyi",
       "howTitle": "Kwa njia gani Tunafanya Kazi",
       "howBody": "Mzozo wetu ni rahisi: Kuchunguza, Ranga, Kifungu, Funga, na Ondoa. Wewe unatumia kuhusu biashara yako, tunatathmini biashara yenyewe, kisha tunakufanya, kufunga, na kufuta kwenye vifaa vya kawaida kabla ya wewe kufika.",
       "teamTitle": "Shirika",
-      "teamSubtitle": "Watu wanne, shirika mmoja",
+      "teamSubtitle": "Watu watano, shirika moja",
       "motivationLabel": "Kwa nini tunafanya kazi hii",
       "linksLabel": "Tafuta muziki",
       "contactTitle": "Mteja",
       "contactCta": "Sema kwa mtu mwenye kuda",
+      "contactLabel": "Wasiliana Nasi",
       "contactSubtitle": "Tusamehe kufuata na kuelezea unachofanya. Tunasema mradi wako kwa dakika tatu.",
       "contactLead": "Barua pepe, simu, au WhatsApp — yeyote ni rahisi.",
       "members": {
         "atigo": {
           "name": "Atigo Odoch",
           "role": "Msimamo na Mradi",
+          "image": "/team/atigo.jpg",
           "description": "Atigo anasimama na kila mteja. Anasomana, anainuia njia, na kuhakikisha matokeo yametukufa kwa aina iliyotolewa.",
           "motivation": "Alikuwa na mazingira ya maisha ya kubwa. Alifanya GROOVESTREET ili kufaulu biashara zinazopanda kwa bei zinazofaa kwa ijumaa.",
           "links": {
@@ -426,10 +429,21 @@
         "elvis": {
           "name": "Eilu Elvis",
           "role": "Afisa Mkuu wa Uendeshaji (COO)",
-          "image": "/team/elvis.svg",
+          "image": "/team/Elvis.jpeg",
           "description": "Elvis huendelea kusimamia studio: uendeshaji, ratiba za uwasilishaji na maelezo ya kila siku yanayowawezesha timu kuzingatia kazi za wateja.",
           "motivation": "Anaamini uendeshaji mzuri hauonekani — bei sahihi, ratiba sahihi na hakuna mshangao kati ya kuanza na kuzindua.",
           "links": {}
+        },
+        "akandinda": {
+          "name": "Akandinda Junior",
+          "role": "Mbunifu",
+          "image": "/team/akandinda-junior.jpg",
+          "description": "Akandinda anaunda upande wa kuona wa GROOVESTREET: mwelekeo wa chapa, muundo wa kiolesura na maelezo yanayofanya kila ukurasa uonekane umefikiriwa.",
+          "motivation": "Anaamini biashara ndogo inastahili muundo unaoonekana wa kitaalamu, si wa kubahatisha.",
+          "links": {
+            "portfolio": "Portfolio"
+          },
+          "portfolioUrl": "https://akandindajunior.vercel.app/"
         }
       }
     }

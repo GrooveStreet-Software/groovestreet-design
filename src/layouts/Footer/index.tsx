@@ -92,6 +92,21 @@ export function Footer({ cta }: FooterProps) {
                   {contactDetails.phoneDisplay}
                 </a>
               </li>
+              <li>
+                <span className="mb-1 block text-[10px] uppercase tracking-widest text-white/40">
+                  {tContact("phoneAlt")}
+                </span>
+                <a
+                  href={`tel:${contactDetails.phoneAltTel}`}
+                  dir="ltr"
+                  onClick={() =>
+                    trackEvent("phone_click", { location: "footer" })
+                  }
+                  className="text-neutral-300 transition-colors hover:text-white"
+                >
+                  {contactDetails.phoneAltDisplay}
+                </a>
+              </li>
             </ul>
             <div className="mt-5">
               <SocialLinks />

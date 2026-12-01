@@ -142,11 +142,11 @@ export default async function LocaleLayout({
         priceRange: "UGX 100,000–1,600,000",
         address: {
           "@type": "PostalAddress",
-          addressLocality: "Kampala",
+          addressLocality: "Uganda",
           addressCountry: "UG",
         },
         areaServed: [
-          { "@type": "City", name: "Kampala" },
+          { "@type": "City", name: "Uganda" },
           { "@type": "Country", name: "Uganda" },
           { "@type": "Place", name: "East Africa" },
           { "@type": "Place", name: "Worldwide" },
