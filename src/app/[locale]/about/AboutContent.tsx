@@ -12,6 +12,7 @@ import { Button, SectionHeader } from "@/components/ui";
 import { GithubIcon } from "@/components/icons";
 import { Reveal } from "@/components";
 import { Footer } from "@/layouts";
+import { Link } from "@/i18n/navigation";
 import { useContactModal } from "@/providers";
 import {
   contactDetails,
@@ -81,10 +82,17 @@ export function AboutContent() {
                 {t("teamTitle")}
               </h2>
               <p className="mt-3 text-white/70">{t("teamSubtitle")}</p>
+              <Link
+                href="/careers"
+                className="mt-6 inline-flex items-center gap-2 border border-white px-6 py-3 text-xs font-semibold uppercase tracking-widest text-white transition-colors hover:bg-white hover:text-black"
+              >
+                {t("joinTeam")}
+                <ArrowUpRight className="h-4 w-4" />
+              </Link>
             </div>
           </Reveal>
 
-          <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mx-auto grid max-w-sm grid-cols-1 gap-8">
             {keys.map((key, index) => {
               const member = members[key];
 

@@ -33,9 +33,11 @@
   "navigation": {
     "features": "Services",
     "work": "Exemples",
+    "products": "Produits",
     "process": "Processus",
     "pricing": "Tarifs",
     "about": "À propos",
+    "careers": "Carrières",
     "contact": "Contact",
     "openMenu": "Ouvrir le menu",
     "closeMenu": "Fermer le menu"
@@ -271,8 +273,7 @@
       "country": "Monde",
       "social": "Réseaux Sociaux",
       "whatsapp": "WhatsApp",
-      "github": "GitHub",
-      "phoneAlt": "Téléphone"
+      "github": "GitHub"
     },
     "modal": {
       "close": "Fermer le formulaire de contact",
@@ -361,6 +362,32 @@
     }
   },
   "pages": {
+    "products": {
+      "title": "Produits — GROOVESTREET",
+      "description": "Téléchargez des logiciels, applications et outils de GROOVESTREET. De nouveaux produits arrivent.",
+      "label": "Produits",
+      "heading": "Des logiciels, conçus avec soin",
+      "subtitle": "Les téléchargements arrivent",
+      "intro": "Nous créons des logiciels que nous voulons utiliser nous-mêmes — applications ciblées, outils pour développeurs et utilitaires. Dès que les premières versions seront prêtes, elles seront téléchargeables ici.",
+      "loadingLabel": "Préparation des téléchargements",
+      "comingSoon": "Bientôt disponible",
+      "notification": "Vous voulez savoir quand la première version sortira ? Contactez-nous et nous vous tiendrons informé.",
+      "cta": "Se renseigner sur les produits",
+      "items": [
+        {
+          "title": "Applications",
+          "description": "Des applications desktop et web ciblées qui résolvent un problème correctement, sans surcharge."
+        },
+        {
+          "title": "Outils pour développeurs",
+          "description": "Utilitaires, bibliothèques et workflows qui accélèrent la création et la livraison de logiciels."
+        },
+        {
+          "title": "Utilitaires",
+          "description": "De petits outils fiables qui suppriment le travail répétitif du quotidien."
+        }
+      ]
+    },
     "privacy": {
       "title": "Politique de confidentialité — GROOVESTREET",
       "description": "Comment GROOVESTREET collecte, utilise et protège vos informations.",
@@ -429,18 +456,19 @@
     },
     "about": {
       "title": "À propos — GROOVESTREET",
-      "description": "Découvrez GROOVESTREET : un studio de design en Ouganda où une équipe concentrée crée avec l'IA.",
+      "description": "Découvrez GROOVESTREET : un studio de design dirigé par son fondateur en Ouganda, qui crée des sites, des logiciels et des outils numériques avec l'IA.",
       "label": "À propos",
       "heading": "Le Studio",
       "subtitle": "Une équipe, amplifiée par l'IA",
       "whoTitle": "Qui nous sommes",
       "whoBody": "GROOVESTREET est une agence de conception logicielle basée en Ouganda. Nous concevons et construisons des sites web, des logiciels et des outils numériques premium pour les entreprises en croissance en Afrique de l'Est et au-delà.",
-      "whoBody2": "Nous sommes une équipe concentrée qui utilise l'IA comme un outil, pas comme un remplacement du savoir-faire. Cette combinaison nous permet d'avancer plus vite, de maîtriser les coûts et d'offrir une finition qu'une structure d'agence classique aurait du mal à égaler.",
+      "whoBody2": "Nous sommes un studio dirigé par son fondateur qui utilise l'IA comme un outil, pas comme un remplacement du savoir-faire. Cette combinaison nous permet d'avancer plus vite, de maîtriser les coûts et d'offrir une finition qu'une structure d'agence classique aurait du mal à égaler.",
       "whatTitle": "Ce que nous faisons",
       "howTitle": "Notre méthode",
       "howBody": "Notre processus est simple : Découverte, Devis, Conception, Réalisation, Lancement. Vous nous parlez de votre activité, nous établissons un devis fixe en UGX avec un calendrier écrit, puis nous concevons, réalisons et testons sur de vrais appareils.",
       "teamTitle": "L'Équipe",
-      "teamSubtitle": "Cinq personnes, un studio",
+      "teamSubtitle": "Le meilleur, à votre service",
+      "joinTeam": "Rejoindre l'équipe",
       "motivationLabel": "Pourquoi nous le faisons",
       "linksLabel": "Nous trouver",
       "contactTitle": "Contact",
@@ -451,7 +479,7 @@
       "members": {
         "atigo": {
           "name": "Atigo Paul Odoch",
-          "role": "Chef d'équipe & Fondateur",
+          "role": "Fondateur & CEO",
           "image": "/team/atigo.jpg",
           "description": "Atigo dirige le studio et chaque relation client. Il écoute, définit l'approche et s'assure que le résultat tient les promesses du devis.",
           "motivation": "Il a vu trop de bonnes entreprises ougandaises rester invisibles en ligne. Il a créé GROOVESTREET pour changer cela — à des prix qu'une entreprise en croissance peut vraiment payer.",
@@ -461,45 +489,97 @@
           },
           "portfolioUrl": "https://atigo.dev/",
           "email": "atgodoch@gmail.com"
+        }
+      }
+    },
+    "careers": {
+      "title": "Carrières — GROOVESTREET",
+      "description": "Postes ouverts chez GROOVESTREET. Postulez pour créer des sites, des logiciels et des outils numériques avec un studio dirigé par son fondateur en Ouganda.",
+      "label": "Carrières",
+      "heading": "Construisez avec GROOVESTREET",
+      "subtitle": "Des postes ouverts pour les personnes qui aiment le travail bien fait",
+      "intro": "Nous recrutons pour un petit studio concentré. Ces postes sont concrets, pratiques et ouverts aux personnes en début de parcours — aucune expérience professionnelle n'est exigée.",
+      "positionsTitle": "Postes ouverts",
+      "applyFor": "Postuler à ce poste",
+      "positions": {
+        "systems": {
+          "title": "Concepteur de systèmes & Programmeur",
+          "type": "Temps plein",
+          "location": "Principalement à distance",
+          "summary": "Concevez de vrais systèmes — applications, frameworks, services et l'architecture qui les sous-tend. C'est un rôle d'ingénierie logicielle, pas de création de sites web.",
+          "requirementsTitle": "Ce qu'il vous faut",
+          "requirements": [
+            "Solide maîtrise de l'architecture logicielle et de la conception de systèmes.",
+            "Capacité à modéliser les données, concevoir des API et structurer des applications qui restent maintenables en grandissant.",
+            "Maîtrise d'au moins un langage backend comme Python, Go, Java ou C#.",
+            "Connaissance pratique d'un framework front-end moderne comme React ou Next.js.",
+            "Compréhension des algorithmes, structures de données, concurrence et performance.",
+            "À l'aise avec Git et la collaboration via des pull requests.",
+            "Connexion internet fiable et communication écrite claire pour le télétravail.",
+            "Disponible à temps plein."
+          ]
         },
-        "nelson": {
-          "name": "Namusoboko Nelson",
-          "role": "Développement & Ingénierie",
-          "image": "/team/nelson.jpg",
-          "description": "Nelson construit les systèmes derrière les sites : API, pipelines de données et intégrations qui font tourner l'ensemble de façon fiable.",
-          "motivation": "Il tient aux systèmes simples, observables et fiables à mesure qu'ils grandissent — et à prouver qu'un travail backend de classe mondiale peut venir d'Ouganda.",
-          "links": {
-            "portfolio": "Portfolio"
+        "cyber": {
+          "title": "Stagiaire en cybersécurité",
+          "type": "Stage · 3 mois",
+          "location": "Temps partiel",
+          "summary": "Apprenez la cybersécurité de façon pratique dans un petit studio : auditez nos systèmes, documentez les risques et aidez-nous à protéger le travail des clients.",
+          "requirementsTitle": "Ce qu'il vous faut",
+          "requirements": [
+            "Un intérêt réel pour la cybersécurité et la façon dont les systèmes sont attaqués.",
+            "Des bases en réseaux, systèmes d'exploitation et web.",
+            "À l'aise avec la ligne de commande Linux et les outils de sécurité courants.",
+            "Envie d'apprendre, de documenter votre travail et de suivre les pratiques de sécurité.",
+            "Disponible à temps partiel pendant 3 mois.",
+            "Connexion internet fiable pour la collaboration à distance."
+          ]
+        }
+      },
+      "form": {
+        "label": "Postuler",
+        "title": "Envoyer votre candidature",
+        "subtitle": "Renseignez vos informations et joignez votre CV ainsi que les documents pertinents.",
+        "submit": "Envoyer la candidature",
+        "sending": "Envoi...",
+        "success": "Candidature envoyée. Merci — nous l'examinerons et reviendrons vers vous.",
+        "error": "Impossible d'envoyer votre candidature. Veuillez réessayer.",
+        "fields": {
+          "position": {
+            "label": "Poste",
+            "placeholder": "Choisir un poste"
           },
-          "portfolioUrl": "https://namusoboko.dev",
-          "email": "namusobokon@gmail.com"
-        },
-        "stuart": {
-          "name": "Stuart Muwonge",
-          "role": "Développement & Ingénierie",
-          "image": "/team/stuart.svg",
-          "description": "Stuart intervient sur toute la stack pour transformer les maquettes en produits fiables, des détails front-end aux services qui les alimentent.",
-          "motivation": "Il aime livrer des logiciels simples à utiliser et croit que la meilleure ingénierie est celle à laquelle les clients n'ont jamais à penser.",
-          "links": {}
-        },
-        "elvis": {
-          "name": "Eilu Elvis",
-          "role": "Directeur des opérations (COO)",
-          "image": "/team/Elvis.jpeg",
-          "description": "Elvis fait tourner le studio : opérations, calendriers de livraison et détails quotidiens qui permettent à l'équipe de se concentrer sur les clients.",
-          "motivation": "Il croit que de bonnes opérations sont invisibles — le bon devis, le bon calendrier et aucune surprise entre le lancement et la livraison.",
-          "links": {}
-        },
-        "akandinda": {
-          "name": "Akandinda Junior",
-          "role": "Designer",
-          "image": "/team/akandinda-junior.jpg",
-          "description": "Akandinda façonne le côté visuel de GROOVESTREET : direction artistique, design d'interface et les détails qui rendent chaque page soignée.",
-          "motivation": "Il croit qu'une petite entreprise mérite un design qui inspire confiance, pas quelque chose d'improvisé.",
-          "links": {
-            "portfolio": "Portfolio"
+          "name": {
+            "label": "Nom complet",
+            "placeholder": "Votre nom complet"
           },
-          "portfolioUrl": "https://akandindajunior.vercel.app/"
+          "email": {
+            "label": "E-mail",
+            "placeholder": "vous@exemple.com"
+          },
+          "phone": {
+            "label": "Téléphone / WhatsApp",
+            "placeholder": "+256 ..."
+          },
+          "location": {
+            "label": "Localisation",
+            "placeholder": "Ville, pays"
+          },
+          "portfolio": {
+            "label": "Portfolio / LinkedIn / GitHub",
+            "placeholder": "https://..."
+          },
+          "message": {
+            "label": "Pourquoi ce poste ?",
+            "placeholder": "Dites-nous brièvement comment vous travaillez et ce que vous voulez construire."
+          },
+          "resume": {
+            "label": "CV",
+            "hint": "Joignez un fichier PDF, DOC ou DOCX de 4 Mo maximum."
+          },
+          "documents": {
+            "label": "Documents complémentaires",
+            "hint": "Facultatif : portfolio, certificats ou autres fichiers pertinents de 4 Mo maximum chacun."
+          }
         }
       }
     }

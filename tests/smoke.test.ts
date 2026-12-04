@@ -205,7 +205,7 @@ describe("GROOVESTREET Site", () => {
       expect(html).toContain("Privacy Policy");
       expect(html).toContain("Terms of Service");
       expect(html).toContain("groovestreetsoftware@gmail.com");
-      expect(html).toContain("+256 786 177 280");
+      expect(html).toContain("+256 774 778 164");
       expect(html).toContain("wa.me/256774778164");
       expect(html).toContain("https://github.com/GrooveStreet-Software");
       expect(html).toContain("Built by Ugandans");
@@ -338,35 +338,34 @@ describe("GROOVESTREET Site", () => {
       expect(html).toContain("Privacy Policy");
     });
 
-    it("features five team members", async () => {
+    it("shows only the founder", async () => {
       const { html } = await fetchOk("/en/about");
       expect(html).toContain("Atigo Paul Odoch");
-      expect(html).toContain("Namusoboko Nelson");
-      expect(html).toContain("Stuart Muwonge");
-      expect(html).toContain("Eilu Elvis");
-      expect(html).toContain("Akandinda Junior");
-      expect(html).not.toContain("Okello Josh");
-      expect(html).not.toContain("Ashaba Emily");
-      expect(html).toContain("Team Lead");
+      expect(html).not.toContain("Namusoboko Nelson");
+      expect(html).not.toContain("Stuart Muwonge");
+      expect(html).not.toContain("Eilu Elvis");
+      expect(html).not.toContain("Akandinda Junior");
+      expect(html).toContain("Founder");
+      expect(html).toContain("CEO");
+      expect(html).toContain("Join the team");
     });
 
-    it("team members have images, motivation and links", async () => {
+    it("founder card has an image, motivation and links", async () => {
       const { html } = await fetchOk("/en/about");
       expect(html).toContain("/team/atigo.jpg");
-      expect(html).toContain("/team/nelson.jpg");
-      expect(html).toContain("/team/stuart.svg");
-      expect(html).toContain("/team/Elvis.jpeg");
-      expect(html).toContain("/team/akandinda-junior.jpg");
+      expect(html).not.toContain("/team/nelson.jpg");
+      expect(html).not.toContain("/team/stuart.svg");
+      expect(html).not.toContain("/team/Elvis.jpeg");
+      expect(html).not.toContain("/team/akandinda-junior.jpg");
       expect(html).toContain("Why we do it");
       expect(html).toContain("https://atigo.dev/");
-      expect(html).toContain("https://namusoboko.dev");
-      expect(html).toContain("https://akandindajunior.vercel.app/");
       expect(html).toContain("https://github.com/GrooveStreet-Software");
     });
 
     it("links a dialable phone number", async () => {
       const { html } = await fetchOk("/en/about");
-      expect(html).toContain("tel:+256786177280");
+      expect(html).toContain("tel:+256774778164");
+      expect(html).not.toContain("tel:+256786177280");
       expect(html).not.toContain("****");
     });
   });
@@ -392,7 +391,7 @@ describe("GROOVESTREET Site", () => {
 
     it("homepage contact section has a dialable phone link", async () => {
       const { html } = await fetchOk("/en/contact");
-      expect(html).toContain("tel:+256786177280");
+      expect(html).toContain("tel:+256774778164");
       expect(html).not.toContain("****");
     });
   });

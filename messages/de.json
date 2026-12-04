@@ -33,9 +33,11 @@
   "navigation": {
     "features": "Leistungen",
     "work": "Beispiele",
+    "products": "Produkte",
     "process": "Ablauf",
     "pricing": "Preise",
     "about": "Über uns",
+    "careers": "Karriere",
     "contact": "Kontakt",
     "openMenu": "Menü öffnen",
     "closeMenu": "Menü schließen"
@@ -361,8 +363,7 @@
       "country": "Weltweit",
       "social": "Soziale Medien",
       "whatsapp": "WhatsApp",
-      "github": "GitHub",
-      "phoneAlt": "Telefon"
+      "github": "GitHub"
     },
     "modal": {
       "close": "Kontaktformular schließen",
@@ -397,18 +398,19 @@
   "pages": {
     "about": {
       "title": "Über uns — GROOVESTREET",
-      "description": "Lernen Sie GROOVESTREET kennen: ein Design-Studio in Uganda, in dem ein fokussiertes Team mit KI arbeitet.",
+      "description": "Lernen Sie GROOVESTREET kennen: ein von seinem Gründer geführtes Design-Studio in Uganda, das Websites, Software und digitale Tools mit KI entwickelt.",
       "label": "Über uns",
       "heading": "Das Studio",
       "subtitle": "Ein Team, verstärkt durch KI",
       "whoTitle": "Wer wir sind",
       "whoBody": "GROOVESTREET ist eine Software-Design-Agentur mit Sitz in Uganda. Wir gestalten und entwickeln Premium-Websites, Software und digitale Tools für wachsende Unternehmen in Ostafrika und darüber hinaus.",
-      "whoBody2": "Wir sind ein fokussiertes Team, das KI als Werkzeug einsetzt – nicht als Ersatz für Handwerk. Diese Kombination lässt uns schneller arbeiten, Kosten niedrig halten und eine Qualität liefern, die eine klassische Agenturstruktur kaum erreichen würde.",
+      "whoBody2": "Wir sind ein von seinem Gründer geführtes Studio, das KI als Werkzeug einsetzt – nicht als Ersatz für Handwerk. Diese Kombination lässt uns schneller arbeiten, Kosten niedrig halten und eine Qualität liefern, die eine klassische Agenturstruktur kaum erreichen würde.",
       "whatTitle": "Was wir tun",
       "howTitle": "So arbeiten wir",
       "howBody": "Unser Ablauf ist einfach: Kennenlernen, Angebot, Gestaltung, Umsetzung, Launch. Sie erzählen uns von Ihrem Geschäft, wir machen ein festes UGX-Angebot mit schriftlichem Zeitplan — dann gestalten, bauen und testen wir auf echten Geräten.",
       "teamTitle": "Das Team",
-      "teamSubtitle": "Fünf Menschen, ein Studio",
+      "teamSubtitle": "Das Beste, zu Ihren Diensten",
+      "joinTeam": "Werde Teil des Teams",
       "motivationLabel": "Warum wir es tun",
       "linksLabel": "So finden Sie uns",
       "contactTitle": "Kontakt",
@@ -419,7 +421,7 @@
       "members": {
         "atigo": {
           "name": "Atigo Paul Odoch",
-          "role": "Teamleiter & Gründer",
+          "role": "Gründer & CEO",
           "image": "/team/atigo.jpg",
           "description": "Atigo leitet das Studio und jede Kundenbeziehung. Er hört zu, gestaltet den Ansatz und sorgt dafür, dass das Ergebnis hält, was das Angebot verspricht.",
           "motivation": "Er hat gesehen, wie viele gute Geschäfte in Uganda online unsichtbar bleiben. Er gründete GROOVESTREET, um das zu ändern — zu Preisen, die ein wachsendes Unternehmen wirklich zahlen kann.",
@@ -429,47 +431,125 @@
           },
           "portfolioUrl": "https://atigo.dev/",
           "email": "atgodoch@gmail.com"
-        },
-        "nelson": {
-          "name": "Namusoboko Nelson",
-          "role": "Entwicklung & Technik",
-          "image": "/team/nelson.jpg",
-          "description": "Nelson baut die Systeme hinter den Websites: APIs, Datenpipelines und Integrationen, die alles zuverlässig am Laufen halten.",
-          "motivation": "Ihm liegen Systeme am Herzen, die einfach, beobachtbar und verlässlich bleiben, wenn sie wachsen — und der Beweis, dass erstklassige Backend-Arbeit aus Uganda kommen kann.",
-          "links": {
-            "portfolio": "Portfolio"
-          },
-          "portfolioUrl": "https://namusoboko.dev",
-          "email": "namusobokon@gmail.com"
-        },
-        "stuart": {
-          "name": "Stuart Muwonge",
-          "role": "Entwicklung & Technik",
-          "image": "/team/stuart.svg",
-          "description": "Stuart arbeitet über den gesamten Stack und macht aus Designs verlässliche Produkte — vom Frontend-Detail bis zu den dahinterliegenden Services.",
-          "motivation": "Er liefert Software, die sich mühelos anfühlt, und glaubt, dass die beste Technik die ist, über die Kunden nie nachdenken müssen.",
-          "links": {}
-        },
-        "elvis": {
-          "name": "Eilu Elvis",
-          "role": "Chief Operating Officer (COO)",
-          "image": "/team/Elvis.jpeg",
-          "description": "Elvis hält das Studio am Laufen: Betrieb, Lieferpläne und die täglichen Details, die dem Team den Rücken freihalten.",
-          "motivation": "Er glaubt, dass gute Abläufe unsichtbar sind — das richtige Angebot, der richtige Zeitplan und keine Überraschungen zwischen Start und Launch.",
-          "links": {}
-        },
-        "akandinda": {
-          "name": "Akandinda Junior",
-          "role": "Designer",
-          "image": "/team/akandinda-junior.jpg",
-          "description": "Akandinda gestaltet die visuelle Seite von GROOVESTREET: Markenrichtung, Interface-Design und die Details, die jede Seite durchdacht wirken lassen.",
-          "motivation": "Er ist überzeugt, dass auch ein kleines Unternehmen Design verdient, das professionell wirkt – nicht improvisiert.",
-          "links": {
-            "portfolio": "Portfolio"
-          },
-          "portfolioUrl": "https://akandindajunior.vercel.app/"
         }
       }
+    },
+    "careers": {
+      "title": "Karriere — GROOVESTREET",
+      "description": "Offene Stellen bei GROOVESTREET. Bewerben Sie sich, um mit einem gründergeführten Studio in Uganda Websites, Software und digitale Tools zu bauen.",
+      "label": "Karriere",
+      "heading": "Bauen Sie mit GROOVESTREET",
+      "subtitle": "Offene Stellen für Menschen, denen Handwerk wichtig ist",
+      "intro": "Wir suchen für ein kleines, fokussiertes Studio. Diese Stellen sind praktisch, direkt und offen für Menschen am Anfang ihres Weges — Berufserfahrung ist nicht erforderlich.",
+      "positionsTitle": "Offene Stellen",
+      "applyFor": "Für diese Stelle bewerben",
+      "positions": {
+        "systems": {
+          "title": "Systemdesigner & Programmierer",
+          "type": "Vollzeit",
+          "location": "Überwiegend remote",
+          "summary": "Entwerfen Sie echte Systeme — Anwendungen, Frameworks, Services und die Architektur dahinter. Dies ist eine Software-Engineering-Rolle, keine Website-Bau-Rolle.",
+          "requirementsTitle": "Was Sie mitbringen",
+          "requirements": [
+            "Starkes Verständnis von Softwarearchitektur und Systemdesign.",
+            "Fähigkeit, Daten zu modellieren, APIs zu entwerfen und Anwendungen zu strukturieren, die auch beim Wachsen wartbar bleiben.",
+            "Sicherheit in mindestens einer Backend-Sprache wie Python, Go, Java oder C#.",
+            "Praktische Kenntnisse eines modernen Frontend-Frameworks wie React oder Next.js.",
+            "Verständnis von Algorithmen, Datenstrukturen, Nebenläufigkeit und Performance.",
+            "Sicherer Umgang mit Git und Zusammenarbeit über Pull Requests.",
+            "Zuverlässiges Internet und klare schriftliche Kommunikation für Remote-Arbeit.",
+            "Verfügbar in Vollzeit."
+          ]
+        },
+        "cyber": {
+          "title": "Praktikant Cybersicherheit",
+          "type": "Praktikum · 3 Monate",
+          "location": "Teilzeit",
+          "summary": "Lernen Sie praktische Cybersicherheit in einem kleinen Studio: Prüfen Sie unsere Systeme, dokumentieren Sie Risiken und helfen Sie, Kundenarbeit sicher zu halten.",
+          "requirementsTitle": "Was Sie mitbringen",
+          "requirements": [
+            "Echtes Interesse an Cybersicherheit und daran, wie Systeme angegriffen werden.",
+            "Grundkenntnisse in Netzwerken, Betriebssystemen und Web.",
+            "Sicherer Umgang mit der Linux-Kommandozeile und gängigen Sicherheitstools.",
+            "Bereitschaft zu lernen, Ihre Arbeit zu dokumentieren und Sicherheitspraktiken zu befolgen.",
+            "Verfügbar in Teilzeit für 3 Monate.",
+            "Zuverlässiges Internet für Remote-Zusammenarbeit."
+          ]
+        }
+      },
+      "form": {
+        "label": "Bewerben",
+        "title": "Bewerbung absenden",
+        "subtitle": "Geben Sie Ihre Daten ein und fügen Sie Ihren Lebenslauf sowie relevante Dokumente bei.",
+        "submit": "Bewerbung absenden",
+        "sending": "Wird gesendet...",
+        "success": "Bewerbung gesendet. Vielen Dank — wir prüfen sie und melden uns bei Ihnen.",
+        "error": "Ihre Bewerbung konnte nicht gesendet werden. Bitte versuchen Sie es erneut.",
+        "fields": {
+          "position": {
+            "label": "Stelle",
+            "placeholder": "Stelle auswählen"
+          },
+          "name": {
+            "label": "Vollständiger Name",
+            "placeholder": "Ihr vollständiger Name"
+          },
+          "email": {
+            "label": "E-Mail",
+            "placeholder": "sie@beispiel.com"
+          },
+          "phone": {
+            "label": "Telefon / WhatsApp",
+            "placeholder": "+256 ..."
+          },
+          "location": {
+            "label": "Standort",
+            "placeholder": "Stadt, Land"
+          },
+          "portfolio": {
+            "label": "Portfolio / LinkedIn / GitHub",
+            "placeholder": "https://..."
+          },
+          "message": {
+            "label": "Warum diese Stelle?",
+            "placeholder": "Erzählen Sie uns kurz, wie Sie arbeiten und was Sie bauen möchten."
+          },
+          "resume": {
+            "label": "Lebenslauf",
+            "hint": "PDF-, DOC- oder DOCX-Datei bis 4 MB beifügen."
+          },
+          "documents": {
+            "label": "Weitere Unterlagen",
+            "hint": "Optional: Portfolio, Zertifikate oder andere relevante Dateien bis 4 MB pro Datei."
+          }
+        }
+      }
+    },
+    "products": {
+      "title": "Produkte — GROOVESTREET",
+      "description": "Laden Sie Software, Anwendungen und Tools von GROOVESTREET herunter. Neue Produkte sind in Arbeit.",
+      "label": "Produkte",
+      "heading": "Software, mit Sorgfalt gebaut",
+      "subtitle": "Downloads sind in Arbeit",
+      "intro": "Wir bauen Software, die wir selbst nutzen möchten — fokussierte Anwendungen, Entwickler-Tools und Utilities. Sobald die ersten Versionen bereit sind, können sie hier heruntergeladen werden.",
+      "loadingLabel": "Downloads werden vorbereitet",
+      "comingSoon": "Demnächst",
+      "notification": "Möchten Sie wissen, wann die erste Version erscheint? Melden Sie sich, und wir halten Sie auf dem Laufenden.",
+      "cta": "Nach Produkten fragen",
+      "items": [
+        {
+          "title": "Anwendungen",
+          "description": "Fokussierte Desktop- und Web-Anwendungen, die ein Problem richtig lösen — ohne Ballast."
+        },
+        {
+          "title": "Entwickler-Tools",
+          "description": "Utilities, Bibliotheken und Workflows, die das Bauen und Ausliefern von Software beschleunigen."
+        },
+        {
+          "title": "Utilities",
+          "description": "Kleine, verlässliche Tools, die wiederkehrende Arbeit aus dem Alltag nehmen."
+        }
+      ]
     },
     "privacy": {
       "title": "Datenschutz — GROOVESTREET",

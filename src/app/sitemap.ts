@@ -5,7 +5,9 @@ import { SITE_URL, samplePreviews } from "@/lib";
 const pages = [
   { path: "", changeFrequency: "monthly", priority: 1 },
   { path: "/samples", changeFrequency: "monthly", priority: 0.9 },
+  { path: "/products", changeFrequency: "monthly", priority: 0.7 },
   { path: "/about", changeFrequency: "yearly", priority: 0.8 },
+  { path: "/careers", changeFrequency: "monthly", priority: 0.6 },
   { path: "/privacy", changeFrequency: "yearly", priority: 0.3 },
   { path: "/terms", changeFrequency: "yearly", priority: 0.3 },
 ] as const;

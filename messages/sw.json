@@ -33,9 +33,11 @@
   "navigation": {
     "features": "Hizbi",
     "work": "Mifano",
+    "products": "Bidhaa",
     "process": "Mzozo",
     "pricing": "Bei",
     "about": "Kuhusu",
+    "careers": "Ajira",
     "contact": "Mteja",
     "openMenu": "Fungua orodha",
     "closeMenu": "Funga orodha"
@@ -271,8 +273,7 @@
       "country": "Duniani",
       "social": "Shule",
       "whatsapp": "WhatsApp",
-      "github": "GitHub",
-      "phoneAlt": "Simu"
+      "github": "GitHub"
     },
     "modal": {
       "close": "Funga kifungu cha mteja",
@@ -355,6 +356,32 @@
     }
   },
   "pages": {
+    "products": {
+      "title": "Bidhaa — GROOVESTREET",
+      "description": "Pakua programu, programu tumizi na zana kutoka GROOVESTREET. Bidhaa mpya zinakuja.",
+      "label": "Bidhaa",
+      "heading": "Programu, zilizojengwa kwa uangalifu",
+      "subtitle": "Vipakuliwa vinakuja",
+      "intro": "Tunajenga programu tunayotaka kutumia wenyewe — programu tumizi zenye lengo, zana za watengenezaji na huduma ndogo. Toleo la kwanza likiwa tayari, litapatikana hapa kwa kupakuliwa.",
+      "loadingLabel": "Tunatayarisha vipakuliwa",
+      "comingSoon": "Inakuja hivi karibuni",
+      "notification": "Unataka kujua toleo la kwanza linatoka lini? Wasiliana nasi na tutakujulisha.",
+      "cta": "Uliza kuhusu bidhaa",
+      "items": [
+        {
+          "title": "Programu Tumizi",
+          "description": "Programu tumizi za desktop na wavuti zenye lengo, zinazotatua tatizo moja ipasavyo bila mzigo wa ziada."
+        },
+        {
+          "title": "Zana za Watengenezaji",
+          "description": "Huduma, maktaba na mitiririko ya kazi inayofanya ujenzi na uwasilishaji wa programu kuwa wa haraka."
+        },
+        {
+          "title": "Huduma Ndogo",
+          "description": "Zana ndogo na za kuaminika zinazoondoa kazi zinazorudiwa kila siku."
+        }
+      ]
+    },
     "privacy": {
       "title": "Sera ya faragha — GROOVESTREET",
       "description": "Kujadiliwa, kutumika, na kuthibitishwa makala yako.",
@@ -373,18 +400,19 @@
     },
     "about": {
       "title": "Kuhusu — GROOVESTREET",
-      "description": "Kuona GROOVESTREET: chanzo cha biashara cha mteja wa Uganda ambapo kundi mmoja unaofanya kwa kiufuzi.",
+      "description": "Kuona GROOVESTREET: studio ya ubunifu inayoongozwa na mwanzilishi wake nchini Uganda, inayounda tovuti, programu na zana za kidijitali kwa AI.",
       "label": "Kuhusu",
       "heading": "Kiwanja",
       "subtitle": "Kundi mmoja, nguvu kubwa",
       "whoTitle": "Kwa aina gani tunafanya kazi",
       "whoBody": "GROOVESTREET ni wakala wa ubunifu wa programu ulioko Uganda. Tunabuni na kujenga tovuti, programu na zana za kidijitali za hali ya juu kwa biashara zinazokua Afrika Mashariki na zaidi.",
-      "whoBody2": "Tunapata kundi mmoja cha kataalamu wa kisasa, ambao inasaidia matumizi ya msingi. Hii inapunguze gharama, kusaidia matumizi ya msingi ya uwazi, na kuongeza ujuzi wa kibinadamu.",
+      "whoBody2": "Tunapata studio inayoongozwa na mwanzilishi wake, inayotumia AI kama chombo, si badala ya ufundi. Mchanganyiko huu hutuwezesha kwenda haraka, kupunguza gharama, na kutoa ubora wa hali ya juu.",
       "whatTitle": "Kile Tunafanyi",
       "howTitle": "Kwa njia gani Tunafanya Kazi",
       "howBody": "Mzozo wetu ni rahisi: Kuchunguza, Ranga, Kifungu, Funga, na Ondoa. Wewe unatumia kuhusu biashara yako, tunatathmini biashara yenyewe, kisha tunakufanya, kufunga, na kufuta kwenye vifaa vya kawaida kabla ya wewe kufika.",
       "teamTitle": "Shirika",
-      "teamSubtitle": "Watu watano, shirika moja",
+      "teamSubtitle": "Bora zaidi, kwa huduma yako",
+      "joinTeam": "Jiunge na timu",
       "motivationLabel": "Kwa nini tunafanya kazi hii",
       "linksLabel": "Tafuta muziki",
       "contactTitle": "Mteja",
@@ -395,7 +423,7 @@
       "members": {
         "atigo": {
           "name": "Atigo Odoch",
-          "role": "Msimamo na Mradi",
+          "role": "Mwanzilishi & CEO",
           "image": "/team/atigo.jpg",
           "description": "Atigo anasimama na kila mteja. Anasomana, anainuia njia, na kuhakikisha matokeo yametukufa kwa aina iliyotolewa.",
           "motivation": "Alikuwa na mazingira ya maisha ya kubwa. Alifanya GROOVESTREET ili kufaulu biashara zinazopanda kwa bei zinazofaa kwa ijumaa.",
@@ -405,45 +433,97 @@
           },
           "portfolioUrl": "https://atigo.dev/",
           "email": "atgodoch@gmail.com"
+        }
+      }
+    },
+    "careers": {
+      "title": "Ajira — GROOVESTREET",
+      "description": "Nafasi za kazi GROOVESTREET. Omba kujenga tovuti, programu na zana za kidijitali na studio inayoongozwa na mwanzilishi wake nchini Uganda.",
+      "label": "Ajira",
+      "heading": "Jenga na GROOVESTREET",
+      "subtitle": "Nafasi zilizo wazi kwa watu wanaojali ufundi",
+      "intro": "Tunaajiri kwa studio ndogo na yenye umakini. Nafasi hizi ni za vitendo, za moja kwa moja na ziko wazi kwa watu walio mwanzoni mwa safari yao — uzoefu wa kazi hauhitajiki.",
+      "positionsTitle": "Nafasi zilizo wazi",
+      "applyFor": "Omba nafasi hii",
+      "positions": {
+        "systems": {
+          "title": "Mbunifu wa Mifumo & Mpangaji Programu",
+          "type": "Muda wote",
+          "location": "Mara nyingi mbali",
+          "summary": "Buni mifumo halisi — programu, frameworks, huduma na usanifu ulio chini yao. Hii ni nafasi ya uhandisi wa programu, si ya kutengeneza tovuti.",
+          "requirementsTitle": "Unachohitaji",
+          "requirements": [
+            "Uelewa imara wa usanifu wa programu na mifumo.",
+            "Uwezo wa kubuni data, API na kuunda programu zinazobaki rahisi kudumisha kadri zinavyokua.",
+            "Umahiri wa angalau lugha moja ya backend kama Python, Go, Java au C#.",
+            "Ujuzi wa kufanya kazi na framework ya kisasa ya front-end kama React au Next.js.",
+            "Uelewa wa algorithms, miundo ya data, ufanisi na utendaji.",
+            "Uwezo wa kutumia Git na kushirikiana kupitia pull requests.",
+            "Mtandao wa kuaminika na mawasiliano wazi ya maandishi kwa kazi ya mbali.",
+            "Upatikanaji wa muda wote."
+          ]
         },
-        "nelson": {
-          "name": "Namusoboko Nelson",
-          "role": "Uendelezaji na Uhandisi",
-          "image": "/team/nelson.jpg",
-          "description": "Nelson hujenga mifumo iliyo nyuma ya tovuti: API, njia za data na miunganisho inayohakikisha kila kitu kinafanya kazi kwa kuaminika.",
-          "motivation": "Anajali mifumo inayobaki rahisi, inayoweza kufuatiliwa na ya kuaminika kadri inavyokua — na kuthibitisha kuwa kazi bora za backend zinaweza kutoka Uganda.",
-          "links": {
-            "portfolio": "Portfolio"
+        "cyber": {
+          "title": "Mwanafunzi wa Usalama wa Mtandao",
+          "type": "Mafunzo · Miezi 3",
+          "location": "Muda mfupi",
+          "summary": "Jifunze usalama wa mtandao kwa vitendo katika studio ndogo: kagua mifumo yetu, andika hatari na tusaidie kuweka kazi za wateja salama.",
+          "requirementsTitle": "Unachohitaji",
+          "requirements": [
+            "Nia ya dhati kuhusu usalama wa mtandao na jinsi mifumo inavyoshambuliwa.",
+            "Maarifa ya msingi ya mitandao, mifumo ya uendeshaji na wavuti.",
+            "Uwezo wa kutumia mstari wa amri wa Linux na zana za kawaida za usalama.",
+            "Utayari wa kujifunza, kuandika kazi yako na kufuata kanuni za usalama.",
+            "Upatikanaji wa muda mfupi kwa miezi 3.",
+            "Mtandao wa kuaminika kwa ushirikiano wa mbali."
+          ]
+        }
+      },
+      "form": {
+        "label": "Omba",
+        "title": "Wasilisha maombi yako",
+        "subtitle": "Jaza taarifa zako na ambatanisha CV yako pamoja na nyaraka muhimu.",
+        "submit": "Wasilisha maombi",
+        "sending": "Inatuma...",
+        "success": "Maombi yametumwa. Asante — tutayakagua na kukujibu.",
+        "error": "Imeshindwa kutuma maombi yako. Tafadhali jaribu tena.",
+        "fields": {
+          "position": {
+            "label": "Nafasi",
+            "placeholder": "Chagua nafasi"
           },
-          "portfolioUrl": "https://namusoboko.dev",
-          "email": "namusobokon@gmail.com"
-        },
-        "stuart": {
-          "name": "Stuart Muwonge",
-          "role": "Uendelezaji na Uhandisi",
-          "image": "/team/stuart.svg",
-          "description": "Stuart hufanya kazi katika hatua zote za ujenzi kubadilisha miundo kuwa bidhaa za kuaminika, kuanzia maelezo ya mbele hadi huduma zinazoziendesha.",
-          "motivation": "Anapenda kuwasilisha programu rahisi kutumia na anaamini uhandisi bora ni ule ambao wateja hawalazimiki kuufikiria.",
-          "links": {}
-        },
-        "elvis": {
-          "name": "Eilu Elvis",
-          "role": "Afisa Mkuu wa Uendeshaji (COO)",
-          "image": "/team/Elvis.jpeg",
-          "description": "Elvis huendelea kusimamia studio: uendeshaji, ratiba za uwasilishaji na maelezo ya kila siku yanayowawezesha timu kuzingatia kazi za wateja.",
-          "motivation": "Anaamini uendeshaji mzuri hauonekani — bei sahihi, ratiba sahihi na hakuna mshangao kati ya kuanza na kuzindua.",
-          "links": {}
-        },
-        "akandinda": {
-          "name": "Akandinda Junior",
-          "role": "Mbunifu",
-          "image": "/team/akandinda-junior.jpg",
-          "description": "Akandinda anaunda upande wa kuona wa GROOVESTREET: mwelekeo wa chapa, muundo wa kiolesura na maelezo yanayofanya kila ukurasa uonekane umefikiriwa.",
-          "motivation": "Anaamini biashara ndogo inastahili muundo unaoonekana wa kitaalamu, si wa kubahatisha.",
-          "links": {
-            "portfolio": "Portfolio"
+          "name": {
+            "label": "Jina kamili",
+            "placeholder": "Jina lako kamili"
           },
-          "portfolioUrl": "https://akandindajunior.vercel.app/"
+          "email": {
+            "label": "Barua pepe",
+            "placeholder": "wewe@mfano.com"
+          },
+          "phone": {
+            "label": "Simu / WhatsApp",
+            "placeholder": "+256 ..."
+          },
+          "location": {
+            "label": "Mahali",
+            "placeholder": "Mji, nchi"
+          },
+          "portfolio": {
+            "label": "Portfolio / LinkedIn / GitHub",
+            "placeholder": "https://..."
+          },
+          "message": {
+            "label": "Kwa nini nafasi hii?",
+            "placeholder": "Tueleze kwa ufupi unavyofanya kazi na unachotaka kujenga."
+          },
+          "resume": {
+            "label": "CV",
+            "hint": "Ambatanisha faili ya PDF, DOC au DOCX hadi 4 MB."
+          },
+          "documents": {
+            "label": "Nyaraka za ziada",
+            "hint": "Hiari: portfolio, vyeti au faili nyingine muhimu hadi 4 MB kila moja."
+          }
         }
       }
     }

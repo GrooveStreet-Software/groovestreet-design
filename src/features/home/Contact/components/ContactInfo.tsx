@@ -68,22 +68,6 @@ export function ContactInfo() {
         </ContactItem>
 
         <ContactItem
-          icon={<Phone className="w-5 h-5 text-white" />}
-          label={t("phoneAlt")}
-        >
-          <a
-            href={`tel:${contactDetails.phoneAltTel}`}
-            dir="ltr"
-            onClick={() =>
-              trackEvent("phone_click", { location: "contact_info" })
-            }
-            className="text-white hover:text-white/70 transition-colors"
-          >
-            {contactDetails.phoneAltDisplay}
-          </a>
-        </ContactItem>
-
-        <ContactItem
           icon={<MapPin className="w-5 h-5 text-white" />}
           label={t("address")}
         >

@@ -33,9 +33,11 @@
   "navigation": {
     "features": "Services",
     "work": "Samples",
+    "products": "Products",
     "process": "Process",
     "pricing": "Pricing",
     "about": "About",
+    "careers": "Careers",
     "contact": "Contact",
     "openMenu": "Open menu",
     "closeMenu": "Close menu"
@@ -271,8 +273,7 @@
       "country": "Worldwide",
       "social": "Social",
       "whatsapp": "WhatsApp",
-      "github": "GitHub",
-      "phoneAlt": "Phone"
+      "github": "GitHub"
     },
     "modal": {
       "close": "Close contact form",
@@ -361,6 +362,32 @@
     }
   },
   "pages": {
+    "products": {
+      "title": "Products — GROOVESTREET",
+      "description": "Download software, applications and tools from GROOVESTREET. New products are on the way.",
+      "label": "Products",
+      "heading": "Software, Built With Care",
+      "subtitle": "Downloads are on the way",
+      "intro": "We are building software we want to use ourselves — focused applications, developer tools and utilities. When the first releases are ready, they will be available to download right here.",
+      "loadingLabel": "Preparing downloads",
+      "comingSoon": "Coming soon",
+      "notification": "Want to know when the first release drops? Get in touch and we will keep you posted.",
+      "cta": "Ask about products",
+      "items": [
+        {
+          "title": "Applications",
+          "description": "Focused desktop and web applications that solve one problem properly, without the bloat."
+        },
+        {
+          "title": "Developer Tools",
+          "description": "Utilities, libraries and workflows that make building and shipping software faster."
+        },
+        {
+          "title": "Utilities",
+          "description": "Small, dependable tools that remove repetitive work from everyday tasks."
+        }
+      ]
+    },
     "privacy": {
       "title": "Privacy Policy — GROOVESTREET",
       "description": "How GROOVESTREET collects, uses and protects your information.",
@@ -429,18 +456,19 @@
     },
     "about": {
       "title": "About Us — GROOVESTREET",
-      "description": "Meet GROOVESTREET: a design studio in Uganda where a focused team builds with AI.",
+      "description": "Meet GROOVESTREET: a founder-led design studio in Uganda building websites, software and digital tools with AI.",
       "label": "About Us",
       "heading": "The Studio",
-      "subtitle": "A Team, Amplified by AI",
+      "subtitle": "One Team, Amplified by AI",
       "whoTitle": "Who We Are",
       "whoBody": "GROOVESTREET is a software design agency based in Uganda. We design and build premium websites, software and digital tools for growing businesses across East Africa and beyond.",
-      "whoBody2": "We are a focused team that uses AI as a tool, not a replacement for craft. That combination lets us move faster, keep costs down, and deliver a level of polish a traditional agency structure would struggle to match.",
+      "whoBody2": "We are a founder-led studio that uses AI as a tool, not a replacement for craft. That combination lets us move faster, keep costs down, and deliver a level of polish a traditional agency structure would struggle to match.",
       "whatTitle": "What We Do",
       "howTitle": "How We Work",
       "howBody": "Our process is simple: Discovery, Quote, Design, Build, Launch. You tell us about your business, we give you a fixed UGX quote with a written timeline, then we design, build and test on real devices before launch.",
       "teamTitle": "The Team",
-      "teamSubtitle": "Five people, one studio",
+      "teamSubtitle": "The very best, at your service",
+      "joinTeam": "Join the team",
       "motivationLabel": "Why we do it",
       "linksLabel": "Find us",
       "contactTitle": "Contact",
@@ -451,7 +479,7 @@
       "members": {
         "atigo": {
           "name": "Atigo Paul Odoch",
-          "role": "Team Lead & Founder",
+          "role": "Founder & CEO",
           "image": "/team/atigo.jpg",
           "description": "Atigo leads the studio and every client relationship. He listens, shapes the approach, and makes sure the result delivers what the quote promised.",
           "motivation": "He watched too many good businesses in Uganda stay invisible online. He built GROOVESTREET to stop that — at prices a growing business can actually pay.",
@@ -461,45 +489,97 @@
           },
           "portfolioUrl": "https://atigo.dev/",
           "email": "atgodoch@gmail.com"
+        }
+      }
+    },
+    "careers": {
+      "title": "Careers — GROOVESTREET",
+      "description": "Open roles at GROOVESTREET. Apply to build websites, software and digital tools with a founder-led studio in Uganda.",
+      "label": "Careers",
+      "heading": "Build with GROOVESTREET",
+      "subtitle": "Open roles for people who care about craft",
+      "intro": "We are hiring for a small, focused studio. These roles are practical, hands-on and open to people at the start of their journey — no prior work experience is required.",
+      "positionsTitle": "Open Positions",
+      "applyFor": "Apply for this role",
+      "positions": {
+        "systems": {
+          "title": "Systems Designer & Programmer",
+          "type": "Full-time",
+          "location": "Mostly remote",
+          "summary": "Design real systems — applications, frameworks, services and the architecture underneath them. This is a software engineering role, not a website-building role.",
+          "requirementsTitle": "What you need",
+          "requirements": [
+            "Strong grasp of software architecture and system design.",
+            "Ability to model data, design APIs and structure applications that stay maintainable as they grow.",
+            "Proficiency in at least one backend language such as Python, Go, Java or C#.",
+            "Working knowledge of a modern front-end framework such as React or Next.js.",
+            "Understanding of algorithms, data structures, concurrency and performance.",
+            "Comfort using Git and collaborating through pull requests.",
+            "Reliable internet and clear written communication for remote work.",
+            "Available full-time."
+          ]
         },
-        "nelson": {
-          "name": "Namusoboko Nelson",
-          "role": "Development & Engineering",
-          "image": "/team/nelson.jpg",
-          "description": "Nelson builds the systems behind the sites: APIs, data pipelines and integrations that keep everything running reliably.",
-          "motivation": "He cares about systems that stay simple, observable and dependable as they grow — and about proving that world-class backend work can come out of Uganda.",
-          "links": {
-            "portfolio": "Portfolio"
+        "cyber": {
+          "title": "Cyber Security Intern",
+          "type": "Internship · 3 months",
+          "location": "Part-time",
+          "summary": "Learn practical cyber security with a small studio: review our systems, document risks and help us keep client work safe.",
+          "requirementsTitle": "What you need",
+          "requirements": [
+            "Genuine interest in cyber security and how systems are attacked.",
+            "Basic knowledge of networking, operating systems and the web.",
+            "Comfort with the Linux command line and common security tools.",
+            "Willingness to learn, document your work and follow security practices.",
+            "Available part-time for 3 months.",
+            "Reliable internet for remote collaboration."
+          ]
+        }
+      },
+      "form": {
+        "label": "Apply",
+        "title": "Submit your application",
+        "subtitle": "Fill in your details and attach your CV and any relevant documents.",
+        "submit": "Submit application",
+        "sending": "Sending...",
+        "success": "Application sent. Thank you — we will review it and get back to you.",
+        "error": "Could not send your application. Please try again.",
+        "fields": {
+          "position": {
+            "label": "Position",
+            "placeholder": "Select a position"
           },
-          "portfolioUrl": "https://namusoboko.dev",
-          "email": "namusobokon@gmail.com"
-        },
-        "stuart": {
-          "name": "Stuart Muwonge",
-          "role": "Development & Engineering",
-          "image": "/team/stuart.svg",
-          "description": "Stuart works across the stack to turn designs into dependable products, from front-end details to the services that power them.",
-          "motivation": "He likes shipping software that feels effortless to use, and believes the best engineering is the kind clients never have to think about.",
-          "links": {}
-        },
-        "elvis": {
-          "name": "Eilu Elvis",
-          "role": "Chief Operating Officer (COO)",
-          "image": "/team/Elvis.jpeg",
-          "description": "Elvis keeps the studio running: operations, delivery schedules and the day-to-day details that let the team focus on client work.",
-          "motivation": "He believes good operations are invisible — the right quote, the right timeline, and no surprises between kickoff and launch.",
-          "links": {}
-        },
-        "akandinda": {
-          "name": "Akandinda Junior",
-          "role": "Designer",
-          "image": "/team/akandinda-junior.jpg",
-          "description": "Akandinda shapes the visual side of GROOVESTREET: brand direction, interface design and the details that make every page feel considered.",
-          "motivation": "He believes a small business deserves design that feels established, not improvised.",
-          "links": {
-            "portfolio": "Portfolio"
+          "name": {
+            "label": "Full name",
+            "placeholder": "Your full name"
           },
-          "portfolioUrl": "https://akandindajunior.vercel.app/"
+          "email": {
+            "label": "Email",
+            "placeholder": "you@example.com"
+          },
+          "phone": {
+            "label": "Phone / WhatsApp",
+            "placeholder": "+256 ..."
+          },
+          "location": {
+            "label": "Location",
+            "placeholder": "City, country"
+          },
+          "portfolio": {
+            "label": "Portfolio / LinkedIn / GitHub",
+            "placeholder": "https://..."
+          },
+          "message": {
+            "label": "Why this role?",
+            "placeholder": "Tell us briefly how you work and what you want to build."
+          },
+          "resume": {
+            "label": "CV / Résumé",
+            "hint": "Attach a PDF, DOC or DOCX file up to 4 MB."
+          },
+          "documents": {
+            "label": "Supporting documents",
+            "hint": "Optional: portfolio, certificates or other relevant files up to 4 MB each."
+          }
         }
       }
     }
