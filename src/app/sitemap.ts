@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { routing } from "@/i18n";
 import { SITE_URL, samplePreviews } from "@/lib";
+import { localizedUrl } from "@/lib/siteUrl";
 
 const pages = [
   { path: "", changeFrequency: "monthly", priority: 1 },
@@ -20,13 +21,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return routing.locales.flatMap((locale) =>
     pages.map((page) => {
       const languages = Object.fromEntries(
-        routing.locales.map((code) => [code, `${SITE_URL}/${code}${page.path}`])
+        routing.locales.map((code) => [code, localizedUrl(code, page.path)])
       );
 
-      languages["x-default"] = `${SITE_URL}/${routing.defaultLocale}${page.path}`;
+      languages["x-default"] = localizedUrl(
+        routing.defaultLocale,
+        page.path
+      );
 
       return {
-        url: `${SITE_URL}/${locale}${page.path}`,
+        url: localizedUrl(locale, page.path),
         lastModified,
         changeFrequency: page.changeFrequency,
         priority: page.priority,

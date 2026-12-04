@@ -16,6 +16,7 @@ import {
 import { Navbar } from "@/layouts";
 import { routing, getDirection, openGraphLocales } from "@/i18n";
 import { SITE_URL, contactDetails } from "@/lib";
+import { localizedUrl } from "@/lib/siteUrl";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
@@ -40,12 +41,12 @@ export async function generateMetadata({
     title: t("title"),
     description: t("description"),
     alternates: {
-      canonical: `/${locale}`,
+      canonical: localizedUrl(locale),
       languages: {
         ...Object.fromEntries(
-          routing.locales.map((code) => [code, `/${code}`])
+          routing.locales.map((code) => [code, localizedUrl(code)])
         ),
-        "x-default": `/${routing.defaultLocale}`,
+        "x-default": localizedUrl(routing.defaultLocale),
       },
     },
     robots: {
@@ -86,7 +87,7 @@ export async function generateMetadata({
     openGraph: {
       title: t("title"),
       description: t("description"),
-      url: `/${locale}`,
+      url: localizedUrl(locale),
       siteName: t("siteName"),
       images: [
         {
@@ -217,7 +218,7 @@ export default async function LocaleLayout({
       {
         "@type": "WebSite",
         "@id": websiteId,
-        url: `${SITE_URL}/${locale}`,
+        url: localizedUrl(locale),
         name: "GROOVESTREET",
         description: t("description"),
         inLanguage: locale,

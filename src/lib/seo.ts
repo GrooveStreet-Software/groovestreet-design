@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { openGraphLocales, routing } from "@/i18n";
-import { SITE_URL } from "./siteUrl";
+import { localizedUrl, SITE_URL } from "./siteUrl";
 
 interface PageMetadataOptions {
   locale: string;
@@ -19,13 +19,13 @@ export function pageMetadata({
   image = "/image.png",
   imageAlt,
 }: PageMetadataOptions): Metadata {
-  const url = `${SITE_URL}/${locale}${path}`;
+  const url = localizedUrl(locale, path);
   const imageUrl = image.startsWith("http") ? image : `${SITE_URL}${image}`;
   const languages = Object.fromEntries(
-    routing.locales.map((code) => [code, `${SITE_URL}/${code}${path}`])
+    routing.locales.map((code) => [code, localizedUrl(code, path)])
   );
 
-  languages["x-default"] = `${SITE_URL}/${routing.defaultLocale}${path}`;
+  languages["x-default"] = localizedUrl(routing.defaultLocale, path);
 
   return {
     title,
