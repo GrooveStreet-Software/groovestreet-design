@@ -1,0 +1,46 @@
+{
+  "version": "5",
+  "remote": {
+    "https://edge.netlify.com/": "607baf43414ddf5d42a24cf0e0ac7d03cc02fbc96f21bc34f027935060e28793",
+    "https://edge.netlify.com/bootstrap/config.ts": "6a2ce0e544e15e8f8883a5c18da5948e37fd0f2619f68cb31f3af53c51817025",
+    "https://edge.netlify.com/bootstrap/context.ts": "2260177df4a7d692f31177ccbf2de969cd8db1269c564a45517d6e47fd7d248f",
+    "https://edge.netlify.com/bootstrap/cookie.ts": "8b0baae708989ca183c6f3b4ab3d029e6abcbc2e43f93edeb0ff447b3bbc3a05",
+    "https://edge.netlify.com/bootstrap/edge_function.ts": "0c6c24959154a4ac64e24077adea5b4d23f01704a1dd1290df56fa9e4c6801f3",
+    "https://edge.netlify.com/bootstrap/globals/types.ts": "eaa6148ded3121d8dee62dd91c86e7fe76601df0f3ca8d7962243a30f4c8935f"
+  },
+  "workspace": {
+    "packageJson": {
+      "dependencies": [
+        "npm:@eslint/eslintrc@3.3.1",
+        "npm:@hookform/resolvers@5.9.1",
+        "npm:@tanstack/react-query@5.104.0",
+        "npm:@types/jest@30",
+        "npm:@types/node@22.20.4",
+        "npm:@types/react-dom@19.3.0",
+        "npm:@types/react@19.3.0",
+        "npm:@types/three@0.187.0",
+        "npm:clsx@2.1.1",
+        "npm:critters@0.0.25",
+        "npm:eslint-config-next@15.5.26",
+        "npm:eslint@9.32.0",
+        "npm:jest@^30.5.2",
+        "npm:lucide-react@0.454.0",
+        "npm:motion@12.43.0",
+        "npm:next-intl@4.14.7",
+        "npm:next-themes@0.4.6",
+        "npm:next@15.5.26",
+        "npm:postcss@8.5.28",
+        "npm:react-dom@19.3.0",
+        "npm:react-hook-form@7.89.0",
+        "npm:react@19.3.0",
+        "npm:tailwind-merge@2.6.1",
+        "npm:tailwindcss-animate@1.0.7",
+        "npm:tailwindcss@3.4.19",
+        "npm:three@0.187.0",
+        "npm:ts-jest@^29.4.15",
+        "npm:typescript@5.9.3",
+        "npm:zod@4.6.5"
+      ]
+    }
+  }
+}
